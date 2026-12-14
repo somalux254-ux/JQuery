@@ -1,0 +1,28 @@
+# jQuery
+
+Personal folder archive.
+
+- [jQuery/A Software Engineer Learns_HTML5, JavaScript and jQuery.pdf](jQuery/A%20Software%20Engineer%20Learns_HTML5%2C%20JavaScript%20and%20jQuery.pdf)
+- [jQuery/Beginning jQuery_.pdf](jQuery/Beginning%20jQuery_.pdf)
+- [jQuery/Head first jQuery_.pdf](jQuery/Head%20first%20jQuery_.pdf)
+- [jQuery/jQuery _Recipes_A Problem-Solution Approach.pdf](jQuery/jQuery%20_Recipes_A%20Problem-Solution%20Approach.pdf)
+- [jQuery/jQuery Cookbook.pdf](jQuery/jQuery%20Cookbook.pdf)
+- [jQuery/jquery essentials.pdf](jQuery/jquery%20essentials.pdf)
+- [jQuery/jQuery for dummies_.pdf](jQuery/jQuery%20for%20dummies_.pdf)
+- [jQuery/jQuery Fundamentals.pdf](jQuery/jQuery%20Fundamentals.pdf)
+- [jQuery/jQuery in 8 hours_.pdf](jQuery/jQuery%20in%208%20hours_.pdf)
+- [jQuery/jQuery in action_.pdf](jQuery/jQuery%20in%20action_.pdf)
+- [jQuery/jquery kochbuch.pdf](jQuery/jquery%20kochbuch.pdf)
+- [jQuery/jquery mobile up and running.pdf](jQuery/jquery%20mobile%20up%20and%20running.pdf)
+- [jQuery/jQuery Mobile Web _Development Essentials.pdf](jQuery/jQuery%20Mobile%20Web%20_Development%20Essentials.pdf)
+- [jQuery/jQuery pocket reference_.pdf](jQuery/jQuery%20pocket%20reference_.pdf)
+- [jQuery/jQuery UI 1.6 _The User Interface Library for jQuery.pdf](jQuery/jQuery%20UI%201.6%20_The%20User%20Interface%20Library%20for%20jQuery.pdf)
+- [jQuery/jQuery UI in Action.pdf](jQuery/jQuery%20UI%20in%20Action.pdf)
+- [jQuery/JQUERY_NOVICE TO NINJA_BY EARLE CASTLEDINE_& CRAIG SHARKIE_NEW KICKS AND TRICKS.pdf](jQuery/JQUERY_NOVICE%20TO%20NINJA_BY%20EARLE%20CASTLEDINE_%26%20CRAIG%20SHARKIE_NEW%20KICKS%20AND%20TRICKS.pdf)
+- [jQuery/Learning from jQuery.pdf](jQuery/Learning%20from%20jQuery.pdf)
+- [jQuery/Learning jQuery _Fourth Edition.pdf](jQuery/Learning%20jQuery%20_Fourth%20Edition.pdf)
+- [jQuery/Mastering jQuery_.pdf](jQuery/Mastering%20jQuery_.pdf)
+- [jQuery/Practical jQuery_.pdf](jQuery/Practical%20jQuery_.pdf)
+- [jQuery/Professional jQuery_.pdf](jQuery/Professional%20jQuery_.pdf)
+- [jQuery/Smashing jQuery_.pdf](jQuery/Smashing%20jQuery_.pdf)
+- [jQuery/Visual quick start guide jquery.pdf](jQuery/Visual%20quick%20start%20guide%20jquery.pdf)
